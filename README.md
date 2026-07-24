@@ -82,18 +82,11 @@ Crowd-Intelligence/
    npm start
    ```
 
-## 📸 Screenshots
-*(Note: Screenshots are currently placeholders and will be updated.)*
-- ![Dashboard Placeholder](https://via.placeholder.com/800x400?text=Dashboard+Overview)
-- ![Analytics Placeholder](https://via.placeholder.com/800x400?text=Queue+Analytics)
-
 ## 🔮 Future Enhancements
 - Integration with edge devices for distributed processing.
 - Predictive analytics to forecast peak times.
 - Mobile application for on-the-go monitoring.
 
-## 👥 Team Members
-- [Your Name / Team Members]
 
 ## 🙏 Acknowledgements
 A special thanks to **HackZen '26 organized by Creozen** for providing the platform and inspiration to build this project!
