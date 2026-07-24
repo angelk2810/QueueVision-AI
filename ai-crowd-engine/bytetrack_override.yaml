@@ -1,0 +1,7 @@
+tracker_type: bytetrack
+track_high_thresh: 0.15      # lowered to accept weak top-down head blobs
+track_low_thresh: 0.05       # lowered for weak detection recovery
+new_track_thresh: 0.15       # Crucial: allows tracks to spawn from weaker detections
+track_buffer: 60             # raised to 60 for longer survival of momentary occlusion
+match_thresh: 0.9            # tightened slightly for dense crowds
+fuse_score: True             # Required by Ultralytics 8.4.92

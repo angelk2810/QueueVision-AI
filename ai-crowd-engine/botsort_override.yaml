@@ -1,0 +1,22 @@
+# QueueVision AI — Custom BotSort tracker config for overhead surveillance
+# Tuned for head-only blobs with high visual similarity between targets.
+# Based on Ultralytics default botsort.yaml with targeted parameter adjustments.
+
+tracker_type: botsort
+
+# Association thresholds
+track_high_thresh: 0.15      # lowered from 0.25 to accept weak top-down head blobs
+track_low_thresh: 0.05       # lowered from 0.10 for weak detection recovery
+new_track_thresh: 0.15       # lowered from 0.30 — allows tracks to spawn from weaker detections
+track_buffer: 45             # raised from 30 — keeps lost tracks alive longer through momentary occlusion
+match_thresh: 0.8            # increased back to 0.8 to prevent false associations of low-conf blobs
+fuse_score: True             # fuse detection score with motion/IoU for matching
+
+# Camera motion compensation
+gmc_method: sparseOptFlow    # handles minor camera vibration
+
+# ReID (disabled — requires a separate appearance model checkpoint)
+proximity_thresh: 0.5
+appearance_thresh: 0.8
+with_reid: False
+model: auto

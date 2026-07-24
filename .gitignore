@@ -1,0 +1,70 @@
+# Dependencies
+node_modules/
+__pycache__/
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Build and Dist
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Caches
+.cache/
+.pytest_cache/
+.coverage
+htmlcov/
+.npm/
+.yarn/
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swo
+
+# Temporary and OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+
+# Media and Large Files
+Videos/
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# AI Models and Weights
+*.pt
+*.pth
+*.onnx
+
+# Testing and Output Files
+test_output*.txt
+test_overlay.txt
+
+# Framework Specific
+.next/
+out/
